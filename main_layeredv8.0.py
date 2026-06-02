@@ -13,7 +13,7 @@ def create_chirp_waveform(pitch, speed, croak, style, duration=1.5):
     Generates an individual organic sound array using Marinelli's 
     odd-ratio FM logic and rapid AM volume flutters [2.1].
     """
-    t = np.linspace(0, duration, int(SAMPLE_RATE * duration), endpoint=False)
+    t = np.linspace(0, duration, int(SAMPLE_RATE * duration), endpoint=False)   
     
     # Subtle organic pitch drift (The chaotic "living" aspect)
     pitch_drift = np.cumsum(np.random.normal(0, 1.2, len(t)))
